@@ -1,9 +1,83 @@
-# Northeast-Nigeria-and-South-Sudan
-Humanitarian Targeting Gaps in South Sudan and Northeast Nigeria | Research project | 
-Compared planned humanitarian coverage across 144 counties and local government areas (79 counties in South Sudan and 65 local government areas in northeast Nigeria) for 2024 and 2025, linking needs, targeting and displacement data.
-Built a pipeline that prevents information leakage: internally displaced persons data restricted to counts dated before each planning year, models validated by year, by state and across countries, preprocessing fitted only on training data, and three missing-data scenarios used to bound the results.
-Found 2025 intersectoral coverage of 63 percent in South Sudan and 52 percent in Nigeria. Protection was the weakest area in both countries (9 to 11 percent in South Sudan, and 26 to 30 percent for housing, land and property and for mine action in Nigeria).
-Showed that the number of people in need and displacement levels explain little of the variation in coverage, since models barely beat a country-median baseline on unseen data. Targeting scaled roughly in proportion to need (elasticity 1.17, 95 percent interval 0.93 to 1.50).
-Showed that missing targeting data in South Sudan is informative (affected counties had median need of about 43,000 people versus 110,000), so analysing only complete cases would bias results toward larger counties.
-Tested fairness of targeting across internally displaced persons, returnees, host communities, age groups and sexes, using bootstrap confidence intervals. Targeting was close to proportional by group and sex, but South Sudan favoured children and older people (27 percent and 20 percent above the sector average) over adults (11 percent below), and Nigerian returnees were about 22 percent below average.
-Produced a stability-tested ranking of under-covered areas, identifying Maridi, Yei, Ezo, Wau and Yambio in South Sudan and Maiha, Hong and Gombi in Nigeria as the least covered relative to expectation.
+# Seasonal Patterns of Flood and Storm Disasters Across Africa: Implications for Humanitarian Preparedness (2000–2021)
+
+Research Focus
+
+This project investigates the seasonal and geographical distribution of flood and storm disasters across African countries. It examines monthly disaster patterns, regional variations and seasonal consistency to identify periods that may require increased humanitarian preparedness.
+
+Research Objectives
+
+Examine the monthly distribution of flood and storm disasters across Africa.
+
+Identify months associated with the highest recorded flood and storm frequencies.
+
+Compare seasonal patterns across African regions.
+
+Identify country-level concentrations of flood and storm disasters.
+
+Assess whether seasonal patterns remain consistent across the study period.
+
+Develop evidence-based insights for region-specific humanitarian preparedness.
+
+Dataset
+
+Source: EM-DAT Natural Disaster Database.
+
+Study Period: 2000–2021.
+
+Geographical Coverage: 54 African countries and areas.
+
+Observations: 1,047 country-level disaster records.
+
+Unique Disaster Events: 953.
+
+Disaster Categories: Floods and storms.
+
+Key Variables: Start Month, Start Year, Disaster Type, Country and Region.
+
+Analytical Methods
+
+Exploratory Data Analysis (EDA).
+
+Monthly and annual frequency analysis.
+
+Country-level and regional comparisons.
+
+Seasonal concentration analysis using the Herfindahl-Hirschman Index (HHI) and normalized entropy.
+
+Heatmaps and time-series visualizations.
+
+Chi-square goodness-of-fit tests.
+
+Chi-square tests of independence.
+
+Cramér's V effect-size analysis.
+
+Comparative analysis of seasonal patterns between 2000–2010 and 2011–2021.
+
+Development of a regional humanitarian preparedness calendar.
+
+Key Findings
+
+August recorded the highest overall flood and storm frequency, with 154 country-level records.
+
+Floods peaked in August, with 145 records (16.92%), while storms peaked in January, with 45 records (23.81%).
+
+Seasonal patterns varied across African regions:
+
+Eastern Africa: January.
+
+Western Africa: August.
+
+Middle Africa: March.
+
+Northern Africa: August.
+
+Southern Africa: January.
+
+Western Africa showed the strongest monthly concentration, with an HHI of 0.20 and normalized entropy of 0.73.
+
+The monthly distribution differed significantly between the two study periods (p = 0.008323).
+
+Statistically significant differences were also identified between flood and storm monthly distributions and across African regions (p < 0.001 for both tests).
+
+Start Month reporting coverage was 99.90%.
